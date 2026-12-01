@@ -1,20 +1,14 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-akarpathy-skill — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-akarpathy-skill/)
 
-﻿# Karpathy-Inspired Claude Code Guidelines
+# Karpathy-Inspired Claude Code Guidelines
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
-
-> Check out my new project [Multica](https://github.com/multica-ai/multica) â€” an open-source platform for running and managing coding agents with reusable skills.
+> Check out my new project [Multica](https://github.com/multica-ai/multica) — an open-source platform for running and managing coding agents with reusable skills.
 >
 > Follow me on X: [https://x.com/jiayuan_jy](https://x.com/jiayuan_jy)
 
 A single `CLAUDE.md` file to improve Claude Code behavior, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
 
-English | [ç®€ä½“ä¸­æ–‡](./README.zh.md)
+English | [简体中文](./README.zh.md)
 
 ## The Problems
 
@@ -45,10 +39,10 @@ Four principles in one file that directly address these issues:
 
 LLMs often pick an interpretation silently and run with it. This principle forces explicit reasoning:
 
-- **State assumptions explicitly** â€” If uncertain, ask rather than guess
-- **Present multiple interpretations** â€” Don't pick silently when ambiguity exists
-- **Push back when warranted** â€” If a simpler approach exists, say so
-- **Stop when confused** â€” Name what's unclear and ask for clarification
+- **State assumptions explicitly** — If uncertain, ask rather than guess
+- **Present multiple interpretations** — Don't pick silently when ambiguity exists
+- **Push back when warranted** — If a simpler approach exists, say so
+- **Stop when confused** — Name what's unclear and ask for clarification
 
 ### 2. Simplicity First
 
@@ -73,7 +67,7 @@ When editing existing code:
 - Don't "improve" adjacent code, comments, or formatting
 - Don't refactor things that aren't broken
 - Match existing style, even if you'd do it differently
-- If you notice unrelated dead code, mention it â€” don't delete it
+- If you notice unrelated dead code, mention it — don't delete it
 
 When your changes create orphans:
 
@@ -97,9 +91,9 @@ Transform imperative tasks into verifiable goals:
 For multi-step tasks, state a brief plan:
 
 ```
-1. [Step] â†’ verify: [check]
-2. [Step] â†’ verify: [check]
-3. [Step] â†’ verify: [check]
+1. [Step] → verify: [check]
+2. [Step] → verify: [check]
+3. [Step] → verify: [check]
 ```
 
 Strong success criteria let the LLM loop independently. Weak criteria ("make it work") require constant clarification.
@@ -149,10 +143,10 @@ The "Goal-Driven Execution" principle captures this: transform imperative instru
 
 These guidelines are working if you see:
 
-- **Fewer unnecessary changes in diffs** â€” Only requested changes appear
-- **Fewer rewrites due to overcomplication** â€” Code is simple the first time
-- **Clarifying questions come before implementation** â€” Not after mistakes
-- **Clean, minimal PRs** â€” No drive-by refactoring or "improvements"
+- **Fewer unnecessary changes in diffs** — Only requested changes appear
+- **Fewer rewrites due to overcomplication** — Code is simple the first time
+- **Clarifying questions come before implementation** — Not after mistakes
+- **Clean, minimal PRs** — No drive-by refactoring or "improvements"
 
 ## Customization
 
@@ -170,17 +164,10 @@ For project-specific rules, add sections like:
 
 ## Tradeoff Note
 
-These guidelines bias toward **caution over speed**. For trivial tasks (simple typo fixes, obvious one-liners), use judgment â€” not every change needs the full rigor.
+These guidelines bias toward **caution over speed**. For trivial tasks (simple typo fixes, obvious one-liners), use judgment — not every change needs the full rigor.
 
 The goal is reducing costly mistakes on non-trivial work, not slowing down simple tasks.
 
 ## License
 
 MIT
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
